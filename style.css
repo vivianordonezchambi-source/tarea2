@@ -1,0 +1,141 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+}
+
+body {
+
+    background: #e4e4e4;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+
+}
+
+.principal {
+
+    width: 1000px;
+    background: white;
+    border: 1px solid #888;
+
+}
+
+
+
+.top {
+
+    background: linear-gradient(to right, #2c6aa0, #0d3b66);
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+
+}
+
+.logo h1 {
+
+    font-size: 34px;
+    letter-spacing: 4px;
+
+}
+
+.logo p {
+
+    font-size: 14px;
+
+}
+
+.usuario {
+
+    text-align: right;
+    font-size: 13px;
+
+}
+
+
+.barra-entidad {
+
+    background: #f0f0f0;
+    padding: 10px;
+    font-size: 14px;
+    border-bottom: 1px solid #ccc;
+
+}
+
+
+
+.layout {
+
+    display: flex;
+    height: 500px;
+
+}
+
+
+.menu {
+
+    width: 220px;
+    background: #f3f3f3;
+    border-right: 1px solid #ccc;
+    padding: 10px;
+
+}
+
+.menu h3 {
+
+    text-align: center;
+    margin-bottom: 10px;
+    color: #0d3b66;
+
+}
+
+.menu button {
+
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 6px;
+    border: 1px solid #888;
+    background: linear-gradient(#ffffff, #dcdcdc);
+    cursor: pointer;
+
+}
+
+.menu button:hover {
+
+    background: #cfe4ff;
+
+}
+
+
+.contenido {
+
+    flex: 1;
+    background: #dce8f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.imagen-fondo {
+
+    background-image: url("https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Casa_de_la_Moneda_de_Potos%C3%AD_%28Bolivia%29.jpg/1280px-Casa_de_la_Moneda_de_Potos%C3%AD_%28Bolivia%29.jpg");
+    background-size: cover;
+    background-position: center;
+
+    width: 90%;
+    height: 90%;
+
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+
+    padding: 20px;
+
+    color: white;
+    font-size: 30px;
+    font-weight: bold;
+
+}
